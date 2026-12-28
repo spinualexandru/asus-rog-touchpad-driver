@@ -1,6 +1,6 @@
 [package]
 name = "asus-rog-touchpad-driver"
-version = "1.1.0"
+version = "1.1.1"
 edition = "2021"
 authors = ["Spinu Alexandru"]
 documentation = "https://github.com/spinualexandru/asus-rog-touchpad-driver"
@@ -34,5 +34,5 @@ regex = "1.13"
 libc = "0.2"
 
 # systemd integration and raw availability checks
-systemd = "0.10"
-libsystemd-sys = "0.9"
+systemd = "0.11"
+libsystemd-sys = "0.10"
