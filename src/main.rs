@@ -869,7 +869,7 @@ fn install_signal_handlers() {
 }
 
 fn notify_systemd(state: &[(&str, &str)]) {
-    match systemd::daemon::notify(false, state.iter()) {
+    match systemd::daemon::notify(state.iter()) {
         Ok(true) => debug!("Sent systemd status notification"),
         Ok(false) => debug!("No systemd notification socket available"),
         Err(e) => warn!("Failed to notify systemd: {}", e),
